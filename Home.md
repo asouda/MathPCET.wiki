@@ -1,3 +1,3 @@
-Welcome to the MathPCET wiki!
+Welcome to MYwiki!
 
 
