@@ -1,3 +1,5 @@
 Welcome to MYwiki!
 
-[the package](./MathPCET.m)
+[MathPCET package](./MathPCET.m)
+
+[README file](./README)
